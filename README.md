@@ -1,6 +1,6 @@
 <!-- Encabezado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Luis%20Fernando%20Caicedo&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Developer%20%C2%B7%20Systems%20Engineering%20Student&descAlignY=58&descSize=16" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=150&text=Luis%20Fernando%20Caicedo&fontSize=48&fontColor=2C9CDB&fontAlignY=40&animation=fadeIn&desc=Desarrollador%20Backend&descSize=18&descAlignY=72&descAlign=50" alt="header" />
 </p>
 
 <p align="center">
@@ -20,12 +20,12 @@
 
 ## 👨‍💻 Sobre mí
 
-- 🎓 Estudiante de **Ingeniería de Sistemas** (10.º semestre) en la UNIAJC, Cali.
+- 🎓 Terminé los 10 semestres de **Ingeniería de Sistemas** en la UNIAJC, Cali.
 - ⚙️ Me enfoco en **backend**: APIs en **Python**, con bases de datos **MySQL, PostgreSQL y Oracle**.
 - 📱 Para el cliente trabajo con **React** (web) y **React Native** (móvil).
 - 🛠️ Trabajo con **Git, Docker y Scrum** en proyectos académicos y personales.
 - 📜 Certificación **SFPC** y diplomados de la **UIS** en Python, Desarrollo Web y Desarrollo de Software.
-- 🌱 Ahora mismo: mi trabajo de grado, una app web para gestionar el despacho de mensajeros.
+- 🌱 Ahora mismo: cursando el diplomado de grado para recibir mi título.
 
 ---
 
@@ -66,7 +66,3 @@
   <img src="https://streak-stats.demolab.com?user=Highlander2003&theme=tokyonight&hide_border=true&locale=es" alt="Racha" />
 </p>
 
-<!-- Pie -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" />
-</p>
