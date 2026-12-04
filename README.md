@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C9CDB&center=true&vCenter=true&width=600&lines=Backend+con+Java%2C+Spring+Boot+y+Python;APIs+REST+%2B+bases+de+datos+relacionales;Frontend+con+React+y+React+Native;Desde+Cali%2C+Colombia+%F0%9F%87%A8%F0%9F%87%B4" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C9CDB&center=true&vCenter=true&width=600&lines=Backend+en+Python;APIs+REST+%2B+bases+de+datos+relacionales;Frontend+con+React+y+React+Native;Desde+Cali%2C+Colombia+%F0%9F%87%A8%F0%9F%87%B4" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,10 +20,10 @@
 ## 👨‍💻 Sobre mí
 
 - 🎓 Estudiante de **Ingeniería de Sistemas** (10.º semestre) en la UNIAJC, Cali.
-- ⚙️ Me enfoco en **backend**: APIs con **Java / Spring Boot** y **Python**, y bases de datos **MySQL, PostgreSQL y Oracle**.
+- ⚙️ Me enfoco en **backend**: APIs en **Python**, con bases de datos **MySQL, PostgreSQL y Oracle**.
 - 📱 Para el cliente trabajo con **React** (web) y **React Native** (móvil).
 - 🛠️ Trabajo con **Git, Docker y Scrum** en proyectos académicos y personales.
-- 📜 Certificación **SFPC** y diplomados de la **UIS** en Java, Python, Desarrollo Web y Desarrollo de Software.
+- 📜 Certificación **SFPC** y diplomados de la **UIS** en Python, Desarrollo Web y Desarrollo de Software.
 - 🌱 Ahora mismo: mi trabajo de grado, una app web para gestionar el despacho de mensajeros.
 
 ---
@@ -31,8 +31,8 @@
 ## 🧰 Tecnologías
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,js,ts,react,svelte&perline=8" alt="Lenguajes y frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,linux,vscode,idea&perline=8" alt="Bases de datos y herramientas" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,js,ts,react,svelte&perline=8" alt="Lenguajes y frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,linux,vscode,pycharm&perline=8" alt="Bases de datos y herramientas" />
 </p>
 
 ---
