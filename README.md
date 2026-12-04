@@ -1,6 +1,6 @@
 <!-- Encabezado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=150&text=Luis%20Fernando%20Caicedo&fontSize=48&fontColor=2C9CDB&fontAlignY=40&animation=fadeIn&desc=Desarrollador%20Backend&descSize=18&descAlignY=72&descAlign=50" alt="header" />
+  <img width="100%" src="./assets/header.svg" alt="Luis Fernando Caicedo - Desarrollador Backend" />
 </p>
 
 <p align="center">
